@@ -1,0 +1,9 @@
+[project]
+name = "01-enterprise-data-lakehouse-platform"
+version = "0.1.0"
+description = "A multinational enterprise lakehouse ingesting ERP, CRM, HR, Finance, IoT and API data into Bronze, Silver and Gold layers."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
